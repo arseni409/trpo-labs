@@ -12,7 +12,7 @@ const openapi = {
   info: {
     title: "Сортировка массива",
     version: "1.0.0",
-    description: "Endpoint сортирует массив целых чисел алгоритмом сортировки слиянием.",
+    description: "Endpoint сортирует массив целых чисел встроенным методом Array.sort с числовым компаратором.",
   },
   servers: [{ url: `http://localhost:${PORT}` }],
   paths: {
